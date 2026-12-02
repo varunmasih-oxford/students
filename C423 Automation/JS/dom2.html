@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <textarea name="" id="txt" cols="100" rows="10"></textarea>
+    </form>
+    <!-- <h1>Hello</h1> -->
+    <button onclick="change_case()">Change to Upper</button>
+
+
+    <script>
+        function change_case(){
+            // var data = document.getElementById("txt").value
+            var data = document.getElementById("txt")
+            data.style.textTransform="uppercase"
+            // console.log(data);
+            
+            // document.getElementsByTagName("h1")[0].style.textTransform="uppercase"
+            
+        }
+        // var a = document.getElementsByTagName("h1")[0].innerText
+        // console.log(a);
+        
+    </script>
+</body>
+</html>

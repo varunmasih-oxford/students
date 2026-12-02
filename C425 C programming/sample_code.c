@@ -89,15 +89,86 @@ int main(){
     //     printf("Not Eligible");
     // }
 
-    int rank = 5;
-    if(rank == 1){
-        printf("Rs 1000\n");
-    }else if(rank == 2){
-        printf("Rs 800\n");
-    }else if(rank == 3){
-        printf("Rs 500\n");
-    }else{
-        printf("Certificate\n");
-    }
+    // int rank = 5;
+    // if(rank == 1){
+    //     printf("Rs 1000\n");
+    // }else if(rank == 2){
+    //     printf("Rs 800\n");
+    // }else if(rank == 3){
+    //     printf("Rs 500\n");
+    // }else{
+    //     printf("Certificate\n");
+    // }
+  
+    // int rank;
+    // printf("Type your rank: ");
+    // scanf("%d", &rank);
+
+    // if(rank == 1 || rank == 2){
+    //     printf("Rs 1000\n");
+    // }else if( rank == 3 || rank == 4){
+    //     printf("Rs 800\n");
+    // }else{
+    //     printf("Certificate\n");
+    // }
+
+    // switch(rank){
+    //     case 1:
+    //         printf("Rs 1000\n");
+    //         break;
+    //     case 2:
+    //         printf("Rs 800\n");
+    //         break;
+    //     case 3:
+    //         printf("Rs 500\n");
+    //         break;
+    //     case 4:
+    //         printf("Rs 300\n");
+    //         break;
+    //     default:
+    //         printf("Certificate\n");
+    // }
+    
+    
+    // Looping Statements
+    // for, while, do-while
+    // initialization, condition, increment/decrement
+
+    // for(int a = 1;a<=10;a++){
+    //     printf("Execute code\n");
+    // }
+    
+
+    // for(int a = 1;a<=10;a++){
+    //     printf("Execute code %d\n", a);
+    // }
+    
+    // int a = 11;
+    // while(a<=15){
+    //     printf("Execute code %d\n", a);
+    //     a++;
+    // }
+    
+    // int a = 11;
+    // while(a<=15){
+    //     printf("Execute code %d\n", a*2);
+    //     a++;
+    // }
+    
+    // int a = 11;
+    // while(a<=15){
+    //     printf("Execute code %d\n", a*a);
+    //     a++;
+    // }
+
+    
+    
+    int a = 20;
+    do{
+        printf("Execute code %d\n", a*a);
+        a++;
+    }while(a<=15);
+
+
     return 0;
 }
