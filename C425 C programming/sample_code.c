@@ -64,7 +64,7 @@ int main(){
     // printf("%d\n", a);
 
     // conditions
-    int x = 500;
+    // int x = 500;
     // printf("%d\n", x != 50);
     
     // if(x == 50){
@@ -163,12 +163,87 @@ int main(){
 
     
     
-    int a = 20;
-    do{
-        printf("Execute code %d\n", a*a);
-        a++;
-    }while(a<=15);
+    // int a = 20;
+    // do{
+    //     printf("Execute code %d\n", a*a);
+    //     a++;
+    // }while(a<=15);
+    
 
+    // Loop Control Statements
+
+    // // break
+    // int a = 20;
+    // while(a<=25){
+    //     printf("Execute code %d\n", a);
+
+    //     if(a == 22){
+    //         break;
+    //     }
+    //     a++;
+    // }
+    
+
+    // continue
+    // int a = 20;
+    // while(a<=25){
+        
+    //     if(a == 22){
+    //         a++;
+    //         continue;
+    //     }
+    //     printf("Execute code %d\n", a);
+    //     a++;
+    // }
+    
+    // for (int i = 1; i<=5; i++){
+    //     if(i == 3){
+    //         continue;
+    //     }
+    //     printf("Execute code %d\n", i);
+
+    // }
+// functions
+// pre-defined functions - scanf(),printf()
+// user-defined functions - abc(), sum(), greet()
+
+
+
+
+    // void greet(){
+    //     printf("Hey all\n");
+    // }
+    // greet();
+    // greet();
+    // greet();
+    // greet();
+    // greet();
+    // greet();
+
+    int sum(int x, int y){
+        printf("Hey all %d\n", x + y);
+        return x + y;
+    }
+    
+    sum(10,20);
+    sum(100,200);
+
+    
+
+    // functions
+    // void abc(char topic[20], int x, int y){
+            
+    //     int sum = x+y;
+    //     printf("Total %s: %d", topic, sum);
+    // }
+    
+    // printf("enter Topic: ");
+    // scanf("%s", topic);
+    // printf("enter 2 numbers: ");
+    // scanf("%d %d", &x, &y);
+    
+
+    
 
     return 0;
 }
