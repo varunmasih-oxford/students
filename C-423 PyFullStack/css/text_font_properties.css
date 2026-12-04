@@ -1,0 +1,47 @@
+/* selectors */
+
+/* universal selector - applies to all elements */
+/* *{
+    text-decoration: underline;
+} */
+/* tag name - applies to all h1 elements */
+/* 
+h1{
+    color: blue;
+} */
+
+/* class selector - applies to elements with class="highlight" */
+/* .highlight{
+    background-color: yellow;
+} */
+/* id selector - applies to element with id="highlight" */
+/* #highlight{
+    border: 2px solid red;
+} */
+
+/* precedence */
+h1{
+    color: blue !important;
+    font-size: 30px;
+    text-align: center;
+    text-decoration: overline;
+    text-decoration: underline !important;
+    text-decoration: line-through;
+    font-weight: bolder;
+    text-transform: uppercase;
+    text-transform: lowercase;
+    text-transform: capitalize;
+    font-style: italic;
+}
+
+p{
+    line-height:3;
+    letter-spacing: 5px;
+    word-spacing: 10px;
+    text-indent: 50px;
+    direction: rtl;
+}
+
+span{
+    vertical-align: super;
+}
