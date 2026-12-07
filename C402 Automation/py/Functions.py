@@ -1,5 +1,6 @@
 # Python functions – define and reuse.
-# Pre-defined (print(), int(), input() ) and user defined (add(), abc(), xyz() ) functions.
+# Pre-defined (print(), int(), input() ) and 
+# user defined (add(), abc(), xyz() ) functions.
 
 
 x = 10
@@ -49,4 +50,12 @@ def add(om, tm=500):
 add(300)
 add(300,300)
 
+def factorial(n):
+    if n==0:
+        return 1
+    else:
+        return n*factorial(n-1)
+    
+print("factorial(5):", factorial(5))
 
+# 5x4x3x2x1 = 120
