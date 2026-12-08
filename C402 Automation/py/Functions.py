@@ -59,3 +59,22 @@ def factorial(n):
 print("factorial(5):", factorial(5))
 
 # 5x4x3x2x1 = 120
+# price = int(input("Enter price: "))
+# if price>2000:
+#     print("Amount to pay:", price-(price*0.1))
+# else:
+#     print("Amount to pay:", price)
+
+
+unit = int(input("Enter unit: "))
+if unit<=100:
+    print("low consumption")
+elif unit>100 and unit<=300:
+    print("moderate consumption")
+elif unit>300 and unit<=500:
+    print("high consumption")
+elif unit>500:
+    print("very high consumption")
+else:
+    print("check your unit")
+    
