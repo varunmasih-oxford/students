@@ -214,8 +214,13 @@ int main(){
     //     printf("Hey all\n");
     // }
     // greet();
-    // greet();
-    // greet();
+    
+    // void greet(char username[20]){
+    //     printf("Hey %s\n", username);
+    // }
+
+    // greet("Rohit");
+    // greet("Alice");
     // greet();
     // greet();
     // greet();
@@ -225,8 +230,8 @@ int main(){
         return x + y;
     }
     
-    sum(10,20);
-    sum(100,200);
+    // sum(10,20);
+    // sum(100,200);
 
     
 
@@ -243,7 +248,22 @@ int main(){
     // scanf("%d %d", &x, &y);
     
 
+    // int abc_fn(int x, int y){
+    //     int sum = x+y;
+    //     return sum;
+        
+    // }    
     
-
+    
+    // printf("Total: %d", abc_fn(10,20));
+    // int z =  abc_fn(10,20);
+    // printf("Total: %d", z);
+    
+    int abc_fn(){
+        return 10;
+        
+    }
+    int z = abc_fn();
+    printf("Total: %d", z);
     return 0;
 }
