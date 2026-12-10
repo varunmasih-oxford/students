@@ -84,9 +84,11 @@ txt = "hello"
 
 # print(not(txt == "hello" and x > y))  # not operator
 
-print(bool(1))
-print(bool(0))
-print(bool("hello"))
-print(bool(""))
-print(bool([0,1,2]))
-print(bool([]))
+# print(bool(1))
+# print(bool(0))
+# print(bool("hello"))
+# print(bool(""))
+# print(bool([0,1,2]))
+# print(bool([]))
+
+
