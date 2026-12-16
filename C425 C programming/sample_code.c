@@ -225,10 +225,10 @@ int main(){
     // greet();
     // greet();
 
-    int sum(int x, int y){
-        printf("Hey all %d\n", x + y);
-        return x + y;
-    }
+    // int sum(int x, int y){
+    //     printf("Hey all %d\n", x + y);
+    //     return x + y;
+    // }
     
     // sum(10,20);
     // sum(100,200);
@@ -259,11 +259,48 @@ int main(){
     // int z =  abc_fn(10,20);
     // printf("Total: %d", z);
     
-    int abc_fn(){
-        return 10;
+//     int abc_fn(){
+//         return 10;
         
-    }
-    int z = abc_fn();
-    printf("Total: %d", z);
-    return 0;
-}
+//     }
+//     int z = abc_fn();
+//     printf("Total: %d", z);
+
+
+// arrays
+
+// int x = 100;
+// printf("%d\n", x);
+
+// int arr[5] = {10, 20, 30, 40, 50};
+// printf("%d\n", arr[1]);
+
+
+// int arr[5];
+// arr[0] = 10;
+// arr[1] = 20;
+// arr[2] = 30;
+// arr[3] = 40;
+// arr[4] = 50;
+
+// printf("%d\n", arr[4]);
+// arr[4] = 500;
+// printf("%d\n", arr[4]);
+
+// for(int i = 0; i < 5; i++){
+//     printf("%d\n", arr[i]);
+// }
+
+int arr_1d[2] = {10, 20};
+printf("%d\n", arr_1d[1]);
+
+int arr_2d[2][2] = {
+    {10, 20},
+    {100, 200}
+};
+printf("%d\n", arr_2d[0][1]);
+
+
+
+return 0;
+};
