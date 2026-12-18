@@ -291,15 +291,41 @@ int main(){
 //     printf("%d\n", arr[i]);
 // }
 
-int arr_1d[2] = {10, 20};
-printf("%d\n", arr_1d[1]);
+// int arr_1d[2] = {10, 20};
+// printf("%d\n", arr_1d[1]);
+
+
+// for (int i = 0; i < 2; i++){
+//     printf("%d\n", arr_1d[i]);
+
+// }
+
+
+
+
+
+// for (int i = 0; i < 2; i++){
+    
+//     for (int j = 0; j < 2; j++){
+//         printf("%d %d\n", i,j);
+//     }
+// }
+
+// loop with 2d array
 
 int arr_2d[2][2] = {
     {10, 20},
     {100, 200}
 };
-printf("%d\n", arr_2d[0][1]);
+// printf("%d\n", arr_2d[0][1]);
 
+
+for (int i = 0; i < 2; i++){
+    
+    for (int j = 0; j < 2; j++){
+        printf("%d\n", arr_2d[i][j]);
+    }
+}
 
 
 return 0;

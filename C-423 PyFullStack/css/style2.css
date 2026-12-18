@@ -1,0 +1,21 @@
+*{
+    text-align: center;
+}
+body{
+    background-color: aqua;
+}
+
+#abc{
+    font-size: 26px;
+}
+
+.xyz{
+    text-transform: uppercase;
+}
+
+
+
+/* univarsal selector */
+/* tag name selector */
+/* id selector */
+/* class selector */

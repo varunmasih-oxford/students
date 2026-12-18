@@ -68,4 +68,44 @@ on artist.artist_id = album.artist_id;
 
 
 
+select * from franchise_tbl;
+select avg(total_revenue_busd) from franchise_tbl;
+
+-- CASE with sub query
+select 
+franchise_name,
+total_revenue_busd,
+case
+when total_revenue_busd > (SELECT avg(total_revenue_busd) from franchise_tbl)  then "Abv Avg"
+else "blw avg"
+end as "status"
+from franchise_tbl;
+
+-- CTAS
+create table abc as select 
+franchise_name,
+total_revenue_busd,
+case
+when total_revenue_busd > (SELECT avg(total_revenue_busd) from franchise_tbl) then "Abv Avg"
+else "blw avg"
+end as "status"
+from franchise_tbl;
+
+
+show tables;
+select * from abc;
+
+select * from album;
+select * from artist;
+
+select *
+from artist as art
+inner join
+album as alb
+on art.artist_id = alb.artist_id;
+
+
+
+
+
 
