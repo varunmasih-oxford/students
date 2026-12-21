@@ -323,8 +323,10 @@ int arr_2d[2][2] = {
 for (int i = 0; i < 2; i++){
     
     for (int j = 0; j < 2; j++){
-        printf("%d\n", arr_2d[i][j]);
+        printf("%d %d\n", i,j);
+        // printf("%d\n", arr_2d[i][j]);
     }
+    
 }
 
 
