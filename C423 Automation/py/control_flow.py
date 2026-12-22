@@ -95,7 +95,27 @@ names = ["naman","dipanshu","Rishabh"]
 # for i in range(1,11,2):
 #     print(i)
 
-for i in range(1,11):
-    if i%2==0:
-        continue
-    print(i)
+# for i in range(1,11):
+#     if i%2==0:
+#         continue
+#     print(i)
+
+# age = 50
+# res = ""
+# if(age>25):
+#     res = "Yes"
+# else:
+#     res = "No"
+
+# print(res)
+
+# # ternary operator
+# xyz = "yes" if age >25 else "No"
+# print(xyz)
+
+x = 200
+def per():
+    pass
+def grade():
+    pass
+
