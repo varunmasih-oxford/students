@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <string.h>
 
 
 int main(){
@@ -320,14 +321,42 @@ int arr_2d[2][2] = {
 // printf("%d\n", arr_2d[0][1]);
 
 
-for (int i = 0; i < 2; i++){
+// for (int i = 0; i < 2; i++){
     
-    for (int j = 0; j < 2; j++){
-        printf("%d %d\n", i,j);
-        // printf("%d\n", arr_2d[i][j]);
-    }
+//     for (int j = 0; j < 2; j++){
+//         printf("%d %d\n", i,j);
+//         // printf("%d\n", arr_2d[i][j]);
+//     }
     
-}
+// }
+
+
+// string
+
+// char name = 'C';
+// printf("%c",name);
+
+// char name[] = "C Programming";
+// printf("%s",name);
+
+char name[20];
+scanf("%s", name);
+char greet[] = "dear ";
+
+
+// printf("hey %s", name);
+// printf("strlen %d\n", strlen(name));
+// printf("strcmp %d\n", strcmp(name,"hello"));
+// printf("strcat %s\n", strcat(greet,name));
+
+// char v1[20] = "a";
+// char v2[20];
+
+// strcpy(v2,v1);
+// printf("Copy %s\n", v2);
+
+printf("%c\n", name[1]);
+printf("%s\n", name);
 
 
 return 0;
