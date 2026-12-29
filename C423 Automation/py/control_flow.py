@@ -57,8 +57,8 @@
 #     print(i)
 
 
-x = [50.5,64.4,22.2,33.3,11.1,88.8,99.2]
-names = ["naman","dipanshu","Rishabh"]
+# x = [50.5,64.4,22.2,33.3,11.1,88.8,99.2]
+# names = ["naman","dipanshu","Rishabh"]
 
 # for i in names:
 #     print(i)
