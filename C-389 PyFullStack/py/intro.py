@@ -16,6 +16,12 @@
 # print(input("enter your name :"))
 
 # variable
-# x = "hello"
-x = input("enter your name :")
-print("Welcome",x)
+# x = "user"
+# x = input("enter your name :")      
+# print("Welcome",x)
+
+
+# data types
+print(type(123))
+print(type("hello"))
+
