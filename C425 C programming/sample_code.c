@@ -355,8 +355,8 @@ char greet[] = "dear ";
 // strcpy(v2,v1);
 // printf("Copy %s\n", v2);
 
-printf("%c\n", name[1]);
-printf("%s\n", name);
+// printf("%c\n", name[1]);
+// printf("%s\n", name);
 
 
 return 0;
